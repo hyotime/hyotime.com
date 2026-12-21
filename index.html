@@ -657,47 +657,6 @@
 
   .about-prose p + p { margin-top: 1.15rem; }
 
-  /* ── STATS ── */
-  .stats {
-    margin-top: 16px;
-    background: var(--white);
-    border-radius: 28px;
-    list-style: none;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    padding: 2.1rem 0.5rem;
-  }
-
-  .stats li {
-    text-align: center;
-    padding: 0.4rem 0.8rem;
-  }
-
-  .stats li + li { border-left: 1px solid var(--line); }
-
-  .stat-num {
-    font-family: var(--serif);
-    font-weight: 600;
-    font-size: clamp(2.1rem, 3vw, 3rem);
-    line-height: 1.15;
-    letter-spacing: -0.03em;
-    color: var(--ink);
-  }
-
-  .stat-label {
-    margin-top: 0.35rem;
-    font-size: 0.95rem;
-    font-weight: 500;
-    color: var(--ink);
-  }
-
-  .stat-note {
-    margin-top: 0.2rem;
-    font-size: 0.78rem;
-    line-height: 1.45;
-    color: var(--muted);
-  }
-
   /* ── CAREER ── */
   .career { padding: 80px 0 20px; }
 
@@ -1127,16 +1086,6 @@
     .about-copy > .text-link { margin-top: 1.35rem; }
 
     .practice-grid { grid-template-columns: 1fr 1fr; }
-
-    .stats { grid-template-columns: 1fr 1fr; padding: 0.6rem 0; }
-
-    .stats li { padding: 1.15rem 0.7rem; }
-
-    .stats li + li { border-left: 0; }
-
-    .stats li:nth-child(odd) { border-right: 1px solid var(--line); }
-
-    .stats li:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   }
 
   @media (max-width: 640px) {
@@ -1318,30 +1267,6 @@
           <a class="text-link" href="#career">경력 및 학력</a>
         </div>
       </article>
-
-      <!-- 15 = 2026 − 2011. 사법연수원 수료 연도에서 계산한 경력 연수. 해가 바뀌면 숫자를 맞춘다. -->
-      <ul class="stats" aria-label="주요 약력">
-        <li>
-          <p class="stat-num">15년</p>
-          <p class="stat-label">경력 연수</p>
-          <p class="stat-note">2011–2026<br>사법연수원 수료 기준</p>
-        </li>
-        <li>
-          <p class="stat-num">7년</p>
-          <p class="stat-label">사내변호사</p>
-          <p class="stat-note">삼성물산 건설부문<br>2017–2024</p>
-        </li>
-        <li>
-          <p class="stat-num">50회</p>
-          <p class="stat-label">사법시험</p>
-          <p class="stat-note">제50회 · 2008년 합격</p>
-        </li>
-        <li>
-          <p class="stat-num">40기</p>
-          <p class="stat-label">사법연수원</p>
-          <p class="stat-note">제40기 · 2011년 수료</p>
-        </li>
-      </ul>
 
       <div class="about-prose">
         <p>김지효 변호사는 사법연수원 수료 후 대한법률구조공단, 법무부 본청에서 공익법무관으로 복무했습니다. 이후 2014년부터 법무법인 KCL 소속변호사로, 2017년부터는 삼성물산 건설부문으로 자리를 옮겨 수석변호사로 근무하였고, 7년간의 사내변호사 활동 후 2024년 4월 법무법인 예헌의 파트너 변호사로 합류했습니다.</p>
