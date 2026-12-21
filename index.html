@@ -227,6 +227,27 @@
     display: flex;
     align-items: center;
     gap: 1.75rem;
+    margin-left: auto;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: none;
+  }
+
+  .nav-actions .btn {
+    min-height: 40px;
+    padding: 0.5rem 0.95rem;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  .btn-outline svg {
+    width: 12px;
+    height: 12px;
+    flex: none;
   }
 
   .nav-links {
@@ -303,6 +324,18 @@
   }
 
   .btn:hover { background: var(--navy-deep); }
+
+  .btn.btn-outline {
+    background: transparent;
+    color: var(--navy);
+    border: 1px solid #c4a574;
+    gap: 0.32rem;
+  }
+
+  .btn.btn-outline:hover {
+    background: rgba(196, 165, 116, 0.12);
+    color: var(--navy-deep);
+  }
 
   .btn-icon {
     width: 48px;
@@ -1040,7 +1073,15 @@
       border-bottom: 1px solid var(--line);
     }
 
-    .nav-menu .btn { margin-top: 0.85rem; }
+    .nav-menu { margin-left: 0; }
+
+    .nav-actions { margin-left: auto; }
+
+    .nav-actions .btn {
+      min-height: 34px;
+      padding: 0.4rem 0.7rem;
+      font-size: 0.75rem;
+    }
 
     .hero { padding-top: 36px; }
 
@@ -1080,6 +1121,34 @@
   }
 
   @media (max-width: 640px) {
+    .logo {
+      font-size: 1.02rem;
+      white-space: nowrap;
+    }
+
+    .nav-inner { gap: 0.4rem; }
+
+    .nav-toggle {
+      width: 40px;
+      height: 40px;
+    }
+
+    .nav-toggle-bars { top: 19px; }
+
+    .nav-toggle-bars,
+    .nav-toggle-bars::before,
+    .nav-toggle-bars::after { left: 11px; }
+
+    .nav-actions { gap: 0.35rem; }
+
+    .nav-actions .btn {
+      min-height: 32px;
+      padding: 0.35rem 0.58rem;
+      font-size: 0.72rem;
+    }
+
+    .btn-outline svg { width: 11px; height: 11px; }
+
     .practice-grid { grid-template-columns: 1fr; }
 
     .practice-card { min-height: 0; }
@@ -1141,7 +1210,17 @@
           <li><a href="#blog">글</a></li>
           <li><a href="#contact">연락처</a></li>
         </ul>
-        <a class="btn" href="#contact">상담 신청하기</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="https://yehunlaw.com/" target="_blank" rel="noopener noreferrer" aria-label="예헌 홈페이지 (새 창)">
+          예헌 홈페이지
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 5h5v5"/>
+            <path d="M10 14 19 5"/>
+            <path d="M19 13.5V18a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4.5"/>
+          </svg>
+        </a>
+        <a class="btn" href="#contact">상담 바로가기</a>
       </div>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="메뉴 열기">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -1162,11 +1241,6 @@
         <p class="hero-rest">어느 순간이건, 고객의 고민을 근본적으로 해결합니다.</p>
         <div class="cta-row">
           <a class="btn" href="#contact">상담 신청하기</a>
-          <a class="btn-icon" href="#contact" aria-label="연락처로 이동">
-            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12h14M13 6l6 6-6 6"/>
-            </svg>
-          </a>
         </div>
       </div>
       <div class="hero-photo-frame">
@@ -1556,6 +1630,10 @@
     });
 
     menu.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    document.querySelector(".nav-actions").addEventListener("click", function (event) {
       if (event.target.closest("a")) setOpen(false);
     });
 
