@@ -463,7 +463,7 @@
 
   .practice-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
     list-style: none;
   }
@@ -1136,8 +1136,6 @@
     .about-meta { margin-top: 1.4rem; }
 
     .about-copy > .text-link { margin-top: 1.35rem; }
-
-    .practice-grid { grid-template-columns: 1fr 1fr; }
   }
 
   @media (max-width: 640px) {
@@ -1169,9 +1167,17 @@
 
     .btn-outline svg { width: 11px; height: 11px; }
 
-    .practice-grid { grid-template-columns: 1fr; }
+    .practice-grid { gap: 10px; }
 
-    .practice-card { min-height: 0; }
+    .practice-card {
+      min-height: 0;
+      padding: 1.2rem 0.95rem 1.1rem;
+      border-radius: 16px;
+    }
+
+    .practice-card h3 { font-size: 1.05rem; }
+
+    .practice-card p { font-size: 0.82rem; }
 
     .about-meta { grid-template-columns: 1fr; }
 
@@ -1457,6 +1463,11 @@
         </li>
         <li class="practice-card">
           <div class="card-rule" aria-hidden="true"></div>
+          <h3>건설·부동산</h3>
+          <p>공사대금 · 하자소송 · 개발사업<br>건설 관계 법령 자문</p>
+        </li>
+        <li class="practice-card">
+          <div class="card-rule" aria-hidden="true"></div>
           <h3>인사·노무</h3>
           <p>임금 · 부당해고 · 직장내 괴롭힘<br>불법파견 · 기간제법</p>
         </li>
@@ -1464,11 +1475,6 @@
           <div class="card-rule" aria-hidden="true"></div>
           <h3>산업안전</h3>
           <p>산업안전보건법<br>중대재해처벌법 대응</p>
-        </li>
-        <li class="practice-card">
-          <div class="card-rule" aria-hidden="true"></div>
-          <h3>건설·부동산</h3>
-          <p>공사대금 · 하자소송 · 개발사업<br>건설 관계 법령 자문</p>
         </li>
         <li class="practice-card">
           <div class="card-rule" aria-hidden="true"></div>
